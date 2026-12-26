@@ -1,0 +1,1 @@
+-test 84 -pstate 0.max -no_restore_default_display -edc_tol 100 -only_family pascal -time -json_append mods.jso -dump_inforom -matsinfo

@@ -1,0 +1,19 @@
+-sli 
+-sli_pixel_clock 540 
+-disable_mods_console 
+-sli_use_display 1 
+-no_pclk_limit 
+-power_cap_policy 7 30000
+-power_cap_policy 8 30000
+-power_cap_policy 9 20000
+-sli_always_approved
+
+-no_gold 
+-disp_ignore_imp 
+
+-pstate 0.max 
+
+-dispclk 1080    
+
+-test 12
+

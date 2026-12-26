@@ -1,0 +1,54 @@
+name: Build Custom ArchISO
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Free up disk space on runner
+        run: |
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/lib/android /usr/share/swift
+          df -h
+
+      - name: Checkout overlay repo
+        uses: actions/checkout@v4
+
+      - name: Build ArchISO
+        run: |
+          mkdir -p out
+          docker run --privileged --rm \
+            -v "${{ github.workspace }}:/work" \
+            -w /work \
+            archlinux:latest \
+            bash -euo pipefail -c '
+              pacman -Syu --noconfirm archiso
+
+              # Start from a clean upstream releng profile
+              cp -r /usr/share/archiso/configs/releng /tmp/profile
+
+              # Layer tracked repo files over releng (skip git/CI metadata and out/)
+              tar -cf - \
+                --exclude=.git \
+                --exclude=.github \
+                --exclude=.gitignore \
+                --exclude=out \
+                . | tar -xf - -C /tmp/profile
+
+              # Ensure vl-setup.sh is executable inside the ISO
+              if [[ -d /tmp/profile/airootfs/root/scripts ]]; then
+                chmod 755 /tmp/profile/airootfs/root/scripts/*.sh
+              fi
+
+              mkarchiso -v -w /tmp/archiso-work -o /work/out /tmp/profile
+            '
+
+      - name: Upload ISO artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: custom-archiso
+          path: out/*.iso
+          retention-days: 14

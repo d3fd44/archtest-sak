@@ -1,0 +1,17 @@
+-only_family maxwell
+-check_linkwidth 0 16 16
+-check_linkspeed 0 5000
+-power_cap_tgp 130000
+-power_cap_policy 5 75000
+-power_cap_policy 6 90000
+-power_cap_policy 7 90000
+-speedo_offset_override 47
+-dramclk 3575,0.all
+-dramclk 3064,2.all
+-chipset_aspm 0
+-testarg 30 AllowCoverageHole true
+-testarg 17 SkipPexSpeedCheck true
+-testarg 275 GPCMarginMHz 10
+-no_gen3
+-testarg 293 UseI2cReads true
+-testarg 78 EndpointError 30

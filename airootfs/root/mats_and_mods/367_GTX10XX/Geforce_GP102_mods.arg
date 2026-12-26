@@ -1,0 +1,11 @@
+-dramclk +2pct,0.all
+-chipset_aspm 0
+-feature_check_skip InitGen
+-testarg 30 AllowCoverageHole true
+-edc_tol 100
+-time
+-matsinfo
+-only_family pascal
+-dump_inforom
+-bg_int_temp_flush 5000 1000 
+-freq_clk_domain_offset_khz gpc 13130

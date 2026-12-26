@@ -1,0 +1,11 @@
+-oqa
+-skip 24
+-testarg 17 SkipPexSpeedCheck true 
+-testarg 30 AllowCoverageHole true
+-power_cap_tgp 160300
+-power_cap_policy 2 75000
+-power_cap_policy 3 79500
+-power_cap_policy 4 79500
+-speedo_offset_override 71
+-pstate_offset_mv -18,8
+-pstate_offset_mv -13,0

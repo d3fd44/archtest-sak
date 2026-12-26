@@ -1,0 +1,11 @@
+-test 24 
+-pstate 0.max
+-poll_interrupts 
+-hdcp_delay 2000 
+-hdcp_timeout 2000
+-edc_tol 100
+-dump_inforom
+-only_family pascal
+-time
+-json_append mods.jso
+-matsinfo

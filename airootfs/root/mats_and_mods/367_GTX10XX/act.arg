@@ -1,0 +1,2 @@
+-readspec act.spc -test 92 -testarg 92 FreqSweepOctavesPerSecond 0 -testarg 92 DutyPct 80 -poll_interrupts -no_gold -no_wc -pstate 0 -testarg 92 StartFreq 10000 -only_family pascal -time -json_append mods.jso -matsinfo -edc_tol 100 -dump_inforom
+

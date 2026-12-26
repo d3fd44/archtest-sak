@@ -1,0 +1,19 @@
+-check_linkwidth 0 16 16
+-check_linkspeed 0 5000
+-power_cap_tgp 176000
+-power_cap_policy 4 99000
+-power_cap_policy 5 99000
+-dramclk +2pct,0.all
+-vfe_var_override fuse 0 offset 45
+-rail_limit_offset_mv nvvdd vmin -25
+-chipset_aspm 0
+-feature_check_skip InitGen
+-testarg 30 AllowCoverageHole true
+-no_gen3
+-edc_tol 100
+-json
+-json_append mods.jso
+-time
+-matsinfo
+-only_family pascal
+-testarg 78 EndpointError 20

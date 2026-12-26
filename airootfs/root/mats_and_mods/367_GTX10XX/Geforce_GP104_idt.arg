@@ -1,0 +1,1 @@
+-pstate 0.intersect -check_displays -edc_tol 100 -only_family pascal -time -json_append mods.jso -dump_inforom -matsinfo

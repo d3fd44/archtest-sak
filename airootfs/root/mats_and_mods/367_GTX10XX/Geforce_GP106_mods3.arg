@@ -1,0 +1,14 @@
+-dramclk +2pct,0.all
+-chipset_aspm 0
+-edc_tol 100
+-json_append mods.jso
+-time
+-matsinfo
+-only_family pascal
+-dump_inforom 
+-power_cap_tgp 140000 
+-power_cap_policy 4 99000 
+-check_linkspeed 0 8000 
+-check_linkwidth 0 16 16 
+-vfe_var_override fuse 0 offset 45 
+-rail_limit_offset_mv nvvdd vmin -25 

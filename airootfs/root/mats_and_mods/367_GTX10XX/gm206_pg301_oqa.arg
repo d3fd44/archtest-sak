@@ -1,0 +1,5 @@
+-oqa
+-skip 24
+-testarg 17 SkipPexSpeedCheck true 
+-testarg 30 AllowCoverageHole true
+

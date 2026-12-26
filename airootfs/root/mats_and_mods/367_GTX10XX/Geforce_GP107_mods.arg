@@ -1,0 +1,13 @@
+-dramclk +2pct,0.all
+-chipset_aspm 0
+-feature_check_skip InitGen
+-testarg 30 AllowCoverageHole true
+-no_gen3
+-edc_tol 100
+-json_append mods.jso
+-time
+-matsinfo
+-only_family pascal
+-dump_inforom
+-bg_int_temp_flush 5000 1000
+-testarg 78 EndpointError 20

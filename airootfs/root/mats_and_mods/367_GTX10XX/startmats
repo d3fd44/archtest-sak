@@ -1,0 +1,9 @@
+367.38.1/mods gputest.js -skip_rm_state_init -mfg;
+sleep 3;
+367.38.1/mods gputest.js -skip_rm_state_init -slt;
+sleep 3;
+367.38.1/mods gputest.js -skip_rm_state_init -oqa;
+sleep 3;
+367.38.1/mats -e 20 -n 01;
+sleep 5;
+nano report.txt

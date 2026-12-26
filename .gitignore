@@ -1,0 +1,28 @@
+# ignore everything by default
+*
+
+# repo files
+!.gitignore
+!.github/
+!.github/**
+
+# archiso overrides
+!packages.x86_64
+!profiledef.sh
+
+# root dir
+!airootfs/
+
+!airootfs/root/
+!airootfs/root/.vimrc
+!airootfs/root/.tmux.conf
+!airootfs/root/scripts/
+!airootfs/root/scripts/**
+!airootfs/root/dependencies/
+!airootfs/root/dependencies/**
+!airootfs/root/mats_and_mods/
+!airootfs/root/mats_and_mods/**
+
+!airootfs/etc/
+!airootfs/etc/modprobe.d/
+!airootfs/etc/modprobe.d/**

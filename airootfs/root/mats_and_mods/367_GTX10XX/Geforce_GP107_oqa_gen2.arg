@@ -1,0 +1,19 @@
+-check_linkwidth 0 16 16
+-check_linkspeed 0 5000
+-no_gen3
+-testarg 293 UseI2cReads true 
+-chipset_aspm 0 
+-testarg 30 AllowCoverageHole true
+-feature_check_skip InitGen
+-only_family pascal
+-time
+-json_append mods.jso
+-matsinfo
+-edc_tol 100
+-dump_inforom
+-bg_int_temp_flush 5000 1000 
+
+
+
+
+

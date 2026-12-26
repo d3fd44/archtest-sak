@@ -1,0 +1,13 @@
+-sli
+-readspec Geforce_GP102_sli.spc
+-no_gold
+-no_pclk_limit 
+-poll_interrupts 
+-rmkey RmMIONoPowerOff 1
+-rmkey RmDistRenderMax 1323
+-edc_tol 100
+-only_family pascal
+-time
+-json_append mods.jso
+-matsinfo
+-dump_inforom

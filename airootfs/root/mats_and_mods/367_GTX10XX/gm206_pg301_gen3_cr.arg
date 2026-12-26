@@ -1,0 +1,10 @@
+-only_family maxwell
+-check_linkwidth 0 16 16
+-check_linkspeed 0 8000
+-power_cap_tgp 130000
+-power_cap_policy 4 75000
+-power_cap_policy 5 90000
+-speedo_offset_override 47
+-chipset_aspm 0
+-dramclk 3575,0.all
+-dramclk 3064,2.all
